@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7e9e7">
+  <title>A little reminder for you ♡</title>
+  <style>
+    :root {
+      --cream: #fff9f4;
+      --pink: #f3d9d7;
+      --rose: #bd777d;
+      --ink: #493b3d;
+      --muted: #887779;
+      --gold: #c9a56b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      background:
+        radial-gradient(circle at 10% 10%, #fff 0 2px, transparent 3px),
+        radial-gradient(circle at 85% 25%, #fff 0 2px, transparent 3px),
+        linear-gradient(145deg, #f8e9e5, #f9f2e9 55%, #f2e2e1);
+      background-size: 110px 110px, 150px 150px, auto;
+      display: grid; place-items: center; padding: 24px 15px;
+    }
+    .page { width: min(100%, 470px); text-align: center; }
+    .topline { color: var(--rose); letter-spacing: .22em; text-transform: uppercase; font: 11px Arial, sans-serif; }
+    .card {
+      margin-top: 18px; padding: 34px 25px 29px; border-radius: 26px;
+      background: rgba(255, 250, 246, .88);
+      border: 1px solid rgba(189,119,125,.22);
+      box-shadow: 0 18px 55px rgba(107,73,76,.12);
+      position: relative; overflow: hidden;
+    }
+    .card:before, .card:after {
+      content: "✦"; position: absolute; color: #d8b98b; opacity: .7; font-size: 20px;
+    }
+    .card:before { top: 17px; left: 20px; }
+    .card:after { bottom: 17px; right: 20px; }
+    .flower { font-size: 34px; margin: 7px 0 14px; }
+    h1 { font-size: clamp(29px, 8vw, 39px); line-height: 1.15; font-weight: 400; margin: 0 0 12px; }
+    .subtitle { color: var(--muted); font: 13px/1.7 Arial, sans-serif; margin: 0 auto 23px; max-width: 310px; }
+    .note {
+      text-align: left; background: #fff; border-left: 3px solid var(--rose);
+      border-radius: 5px 13px 13px 5px; padding: 18px 17px; margin: 20px 0;
+      font-size: 16px; line-height: 1.8;
+    }
+    .note p { margin: 0 0 12px; }
+    .note p:last-child { margin-bottom: 0; }
+    .highlight { color: #a65e68; font-style: italic; }
+    button {
+      border: 0; border-radius: 999px; padding: 13px 22px; margin-top: 8px;
+      background: #b8737b; color: white; font: 13px Arial, sans-serif;
+      letter-spacing: .04em; cursor: pointer; box-shadow: 0 7px 18px #b8737b35;
+      transition: transform .2s, background .2s;
+    }
+    button:hover { transform: translateY(-2px); background: #a9636d; }
+    #extra { display: none; margin: 18px 0 0; color: #815b60; font-size: 17px; line-height: 1.7; }
+    .footer { margin-top: 19px; color: #927e7d; font: 11px Arial, sans-serif; letter-spacing: .08em; }
+    .tiny { color: #b18b8d; font-size: 12px; margin-top: 13px; }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="topline">a small note for my favourite person</div>
+    <section class="card">
+      <div class="flower">🌷</div>
+      <h1>Wiféyyy jii,<br>please read this ♡</h1>
+      <p class="subtitle">I know today didn't go the way you hoped. But there's something I need you to remember.</p>
+
+      <div class="note">
+        <p>My love, I know you're upset about your exam, and maybe your mind keeps replaying all the things you think went wrong.</p>
+        <p>But <span class="highlight">one difficult exam cannot measure your intelligence, your effort, or your worth.</span></p>
+        <p>You are allowed to feel disappointed. Take a breath, give yourself a little time, and please don't be too hard on yourself. You tried, and that matters too.</p>
+        <p>Whatever the result turns out to be, it is only one part of your story — not the whole story.</p>
+      </div>
+
+      <p style="font-size:16px;line-height:1.7;margin:0 0 14px">
+        I'm proud of you beyond marks, beyond grades, and beyond every exam. Always.
+      </p>
+      <button type="button" onclick="showNote()">Tap here, my love ♡</button>
+      <div id="extra">
+        And please remember: you don't have to pretend you're okay right now. Rest a little, drink some water, and let tomorrow be tomorrow. I'm on your side. 🌷
+        <div style="margin-top:12px">— your babyyy jii 👀💗</div>
+      </div>
+      <div class="tiny">A bad paper is a moment, not your identity.</div>
+    </section>
+    <div class="footer">MADE WITH ALL MY LOVE · JUST FOR YOU</div>
+  </main>
+  <script>
+    function showNote() {
+      const note = document.getElementById('extra');
+      note.style.display = note.style.display === 'block' ? 'none' : 'block';
+    }
+  </script>
+</body>
+</html>
